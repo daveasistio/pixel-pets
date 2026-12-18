@@ -1,0 +1,10 @@
+{
+  "name": "daimon-cat",
+  "version": "0.3.0",
+  "description": "A small pixel pet above the prompt (cat, golden retriever, mage girl, dino professor). /pet hides or shows it, /pet <name> switches, /pet list shows the choices. No shell, network or file access.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Daimon, after Eran Peled's pixel-pet README"
+  },
+  "license": "MIT"
+}

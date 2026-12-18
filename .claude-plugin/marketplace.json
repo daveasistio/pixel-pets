@@ -1,0 +1,5 @@
+{
+  "name": "pixel-pets",
+  "owner": { "name": "daveasistio" },
+  "plugins": [{ "name": "daimon-cat", "source": "./" }]
+}
